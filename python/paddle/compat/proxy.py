@@ -210,7 +210,7 @@ def _is_torch_module(name: str) -> bool:
 
 
 def _is_torch_proxy_local_enabled_module(
-    name: str, scope: frozenset[str]
+    name: str, scope: Iterable[str]
 ) -> bool:
     for enabled_module in scope:
         if _is_specific_module_or_its_submodule(name, enabled_module):
